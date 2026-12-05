@@ -1,0 +1,20 @@
+{
+  "slug": "lv-001",
+  "number": 1,
+  "title": "Sign-Off Copy",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "1fb39b24f934697a0c895dc11839b4a7",
+  "userHashHex": "97ddba38b88e88e96250dedb6e8d20c76136db64a254216b0e2c8f463fb1c51b",
+  "passHashHex": "645cbb012cef844db5775ccea8f4048638cd0b4b2cb93561a2dbb19c8d7cef4d",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-sign-off-copy",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

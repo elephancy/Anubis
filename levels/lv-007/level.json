@@ -1,0 +1,20 @@
+{
+  "slug": "lv-007",
+  "number": 7,
+  "title": "Routing Slip",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "1f39a309820c492dadc22091173d7838",
+  "userHashHex": "1d8d012c44845f8ae98df47a030f45dcd8bf93ae6d78f23db472d0d2a27eeff8",
+  "passHashHex": "9b90511fa9f540f32b13b7d3e655d0880a8b99e3ec0210e60ee14a3baa6678cc",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-routing-slip",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

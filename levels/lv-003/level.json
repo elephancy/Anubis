@@ -1,0 +1,20 @@
+{
+  "slug": "lv-003",
+  "number": 3,
+  "title": "Rejected Track",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "dbfe5a1fdc714c1ef71e707d62755835",
+  "userHashHex": "2a7e052b72a4529f2b12b4467694c186aa26fca0bed5216005833ecd3b84b4a5",
+  "passHashHex": "4a1667ffd932a53539f7b224e0239ada4ab85de92b5633d7195193537560f107",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-rejected-track",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

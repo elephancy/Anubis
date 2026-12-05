@@ -1,0 +1,20 @@
+{
+  "slug": "lv-006",
+  "number": 6,
+  "title": "Carrier Room",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "49db334fd8fabd2e1dd3b8daabacac1e",
+  "userHashHex": "9408cfa0de7d725c3ab0ee8a41bd13d471f52f433b754d9e6db1ed9ad5e72def",
+  "passHashHex": "72fcf3b56d7d4d48b077a4536a1d222bef0271c122382ceeec361cb037a639e0",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-carrier-room",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

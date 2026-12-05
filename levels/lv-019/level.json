@@ -1,0 +1,20 @@
+{
+  "slug": "lv-019",
+  "number": 19,
+  "title": "Miniature Contact",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "798c13a028828c325734de2d26bed3db",
+  "userHashHex": "af61e319357a9f175bd0521a73a04b68779cde0fca83be14c889814ac86d74ab",
+  "passHashHex": "f6a131e09c03e8460f997ac2bf008c9c57d5ab678cdb33a46abda9c859d6ea29",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-miniature-proof",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

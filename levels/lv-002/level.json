@@ -1,0 +1,20 @@
+{
+  "slug": "lv-002",
+  "number": 2,
+  "title": "Contact Omission",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "79f4d38e0a58d918b65218d1844d3b96",
+  "userHashHex": "dc449575b8e288ba709c6aa13aa1d731df572fc3e8446fe4f47255e837ea9d2b",
+  "passHashHex": "9a31c66bdae97d32769572e1db18a7717fe8790faaa0e90f3cbff27ab0cd9ca2",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-contact-omission",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

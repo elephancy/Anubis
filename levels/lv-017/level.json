@@ -1,0 +1,20 @@
+{
+  "slug": "lv-017",
+  "number": 17,
+  "title": "Receiver Log",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "1d1f86936aa1a95615a6880ffed524b9",
+  "userHashHex": "78463e9fa444b914545bc7260884cdc39c41459d8742cfc182d204610352b9ca",
+  "passHashHex": "d05d527aaab3580fb3db84f2b0b5d6c177d2e212fb61ba588e172b41de6c5bbc",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-receiver-log",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

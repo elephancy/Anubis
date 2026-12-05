@@ -1,0 +1,20 @@
+{
+  "slug": "lv-008",
+  "number": 8,
+  "title": "County Crawl",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "163939c44e0439d8c268f20d4474c60c",
+  "userHashHex": "a43632598e2fce0a1e1e3b27e373124917a7ccdc033ceeebf8746a9ea7a476d3",
+  "passHashHex": "d3510109e3ca08c6da89d1d8ffd54461123e2aa677c75424d573a0ba8d62c0e6",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-county-crawl",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

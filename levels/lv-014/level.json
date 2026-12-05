@@ -1,0 +1,20 @@
+{
+  "slug": "lv-014",
+  "number": 14,
+  "title": "Parking Still",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "0f3935c6b8bf11704d54a2670c362f6b",
+  "userHashHex": "526539f37f76a320cbb7c71e2660648f8423c0ed3e609d37b5fc237b0ba39377",
+  "passHashHex": "761a1f31f5491df7b78600307575763804124fe87ae4a860c637b813a2256792",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-parking-still",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "lv-022",
+  "number": 22,
+  "title": "Old Bookmark",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "ce2829afeeedd8fdf915eaf6c86aba73",
+  "userHashHex": "10a523c96de76c5fab1319cef129f6cc13eb71b07882021fd224fac78ae73fa4",
+  "passHashHex": "5d5cbdb5f5fd5200bcae8b93ba7469df4f83bd0f8b844f35109fa1a5915ce66e",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-old-bookmark",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

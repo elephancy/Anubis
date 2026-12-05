@@ -1,0 +1,20 @@
+{
+  "slug": "lv-015",
+  "number": 15,
+  "title": "Directory Tear",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "d6a6dff673ada58ab5786aa08de2e347",
+  "userHashHex": "cccaca6f2bff1ef06fd12355c5176162441af7177f19ae5fcf7e9fb69e9d7c96",
+  "passHashHex": "784fdee8d913728da040c12ff5d1e33f4d6bb2d5b26e752f51366f817b089de0",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-directory-tear",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

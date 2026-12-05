@@ -1,0 +1,20 @@
+{
+  "slug": "lv-004",
+  "number": 4,
+  "title": "Lobby Splice",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "f487375653daed7a2eda7b6350b0ebde",
+  "userHashHex": "7b6099d8bc8fa50da19b67d355b9e3492b8b821ac49334fa8e41c87fd4263f8f",
+  "passHashHex": "de57650163a9d2ef2e6b325da5be68561c783c2b273a0490c4763e3d007506cc",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-lobby-cut",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

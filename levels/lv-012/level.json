@@ -1,0 +1,20 @@
+{
+  "slug": "lv-012",
+  "number": 12,
+  "title": "Sewing Tin",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "dfa5cc31f54a843fabd2f95966bc265e",
+  "userHashHex": "c820d5b6a0b3f8e3aa7ef5c11284a7254978fb0629d978dca822d713d4a9c7c4",
+  "passHashHex": "eb783efa6ec6ebce07dd01bd0a03e7192abccebf4b71785bd0cbf18685997575",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-sewing-tin",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

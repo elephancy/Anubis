@@ -1,0 +1,3 @@
+anubis.elfeel.me {
+	reverse_proxy anubis-web:3000
+}

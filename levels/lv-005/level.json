@@ -1,0 +1,20 @@
+{
+  "slug": "lv-005",
+  "number": 5,
+  "title": "After-Hours Drawer",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "7761940d3bf04f779ae494bcb1f76d13",
+  "userHashHex": "e1f153352c3e30edebda2ed04fc6bc410d3c665bbafeb13e819062a2d94e4efb",
+  "passHashHex": "cdf56b8136591611ce5bba5e2eadf8a02344247ebd2e39e34c0e23814367c7c7",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-after-hours-drawer",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

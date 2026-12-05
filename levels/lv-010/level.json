@@ -1,0 +1,20 @@
+{
+  "slug": "lv-010",
+  "number": 10,
+  "title": "Tower Block",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "a2d50cf3f7cd87f16e7a85b47348328a",
+  "userHashHex": "8a8ef65a2789602436d4841ed88f79af5f5dd9d6d74569a850e23282f969b5cc",
+  "passHashHex": "bc3b95ef982b22de8f5c79f256ef29399535ca7ffc86c09411695999c4212525",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-tower-block",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

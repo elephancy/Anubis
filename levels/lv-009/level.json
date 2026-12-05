@@ -1,0 +1,20 @@
+{
+  "slug": "lv-009",
+  "number": 9,
+  "title": "Duplicate Book",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "bd51e2e8ea3e68f4eae6cac2fb4cc697",
+  "userHashHex": "4f40cf505ffe1ffb0825c478a1fa78d52acc9c27fd319a2f0643a63be7d17f6c",
+  "passHashHex": "49e938655dd2c90c9f4fad73e12a95df84689ec180f9e9e004e5bf106cc365c2",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-duplicate-book",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

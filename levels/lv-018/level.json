@@ -1,0 +1,20 @@
+{
+  "slug": "lv-018",
+  "number": 18,
+  "title": "Mail Bundle",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "30816b2e651828524fa17d3bf7f302ad",
+  "userHashHex": "e7644bfc332f609ff83f7b54017a3b817885a9bab6c4b13f937ecec253ab34dd",
+  "passHashHex": "97d91d05b4812584ab8ec7b9b84455a84056d757307f052927d2fe085005a6f3",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-mail-bundle",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

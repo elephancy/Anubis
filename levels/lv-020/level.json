@@ -1,0 +1,20 @@
+{
+  "slug": "lv-020",
+  "number": 20,
+  "title": "Closing Sheet",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "4a2247bb617652a364851b40c2dd289b",
+  "userHashHex": "2adfa3b11ccb1839ac5d12eea6f32e65d68aa8b3c861ecfdc762dead2a02ff96",
+  "passHashHex": "65a0c3a5cfd865388f9d87a9669442569b96cabb3efe6f685a3952d3115138d8",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-closing-sheet",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

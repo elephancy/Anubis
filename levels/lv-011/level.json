@@ -1,0 +1,20 @@
+{
+  "slug": "lv-011",
+  "number": 11,
+  "title": "Utility Canteen",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "21ec07756487391b1cb92cc0e8bdf446",
+  "userHashHex": "08b7c07955ea59dbc14068cf5e4b90c2eea55bd7bfbcde6000af54279eb24224",
+  "passHashHex": "4a54582c6ed85739905e37a6bab3f3995376319c4e3beebe8ec3c03abf5cf4d7",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-utility-kitchen",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

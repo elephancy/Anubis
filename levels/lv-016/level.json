@@ -1,0 +1,20 @@
+{
+  "slug": "lv-016",
+  "number": 16,
+  "title": "Harbor Worksheet",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "5b7948d43d5368712ab8843adc44f3a1",
+  "userHashHex": "5483533c88708faeef314ae29331f063c83fc0b3adc99483ec8b47106a715a6e",
+  "passHashHex": "dca9c9bc10b021aeec41d2274ee32ca0c6f12940ebf6d72ae788edf9c32cac71",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-harbor-worksheet",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}

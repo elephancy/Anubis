@@ -1,0 +1,20 @@
+{
+  "slug": "lv-021",
+  "number": 21,
+  "title": "Camp Transcript",
+  "mode": "form",
+  "kind": "custom",
+  "mdx": "prompt.mdx",
+  "saltHex": "ad176a56d95fe62a753096d983b032b0",
+  "userHashHex": "1d38ae7d88274bd2f78550d3e23b466a349600ff7f62a1a61037b3cc1c435828",
+  "passHashHex": "7db45a173c0f09b4383f97b50c999d980ea6ade68f845cf47768c3107d6e4099",
+  "hintsConsole": [],
+  "hintsSource": [],
+  "theme": {
+    "className": "level-camp-transcript",
+    "cssVars": {
+      "--accent": "#c52237",
+      "--bg": "#050505"
+    }
+  }
+}
