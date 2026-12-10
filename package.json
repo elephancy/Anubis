@@ -39,7 +39,7 @@
     "eslint-config-next": "16.4.2",
     "fast-glob": "file:tools/next-eslint-glob",
     "globals": "^17.7.0",
-    "jsdom": "^29.1.1",
+    "jsdom": "^31.0.1",
     "typescript": "6.0.3",
     "vitest": "^4.1.12"
   },
