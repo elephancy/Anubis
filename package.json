@@ -15,11 +15,11 @@
       "fast-glob": "$fast-glob"
     },
     "vite": "8.2.4",
-    "minimatch": "11.0.1"
+    "minimatch": "^11.0.8"
   },
   "dependencies": {
     "bcryptjs": "3.0.2",
-    "mongodb": "7.4.0",
+    "mongodb": "^7.10.0",
     "next": "^16.4.2",
     "next-mdx-remote": "^6.0.0",
     "react": "^19.2.0",

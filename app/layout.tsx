@@ -5,8 +5,23 @@ import Nav from "@/components/Nav";
 import HorrorFX from "@/components/HorrorFX";
 
 export const metadata = {
-  title: "Anubis",
+  metadataBase: new URL("https://anubis.elfeel.me"),
+  title: "Anubis | Analog Horror Puzzle ARG",
   description: "An analog horror ARG. Inspect. Decode. Advance.",
+  openGraph: {
+    type: "website",
+    siteName: "Anubis",
+    url: "https://anubis.elfeel.me/",
+    title: "Anubis | Analog Horror Puzzle ARG",
+    description: "An analog horror ARG. Inspect. Decode. Advance.",
+    images: [{ url: "/elephant-logo.png", width: 512, height: 512, alt: "Anubis" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Anubis | Analog Horror Puzzle ARG",
+    description: "An analog horror ARG. Inspect. Decode. Advance.",
+    images: ["/elephant-logo.png"],
+  },
   icons: {
     icon: "/favicon.ico",
     shortcut: "/favicon.ico",
@@ -14,10 +29,32 @@ export const metadata = {
   },
 };
 
+const anubisStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  name: "Anubis",
+  url: "https://anubis.elfeel.me/",
+  applicationCategory: "GameApplication",
+  operatingSystem: "Web",
+  description: "Analog horror puzzle ARG built around damaged signals and hand-authored puzzles.",
+  author: {
+    "@type": "Person",
+    "@id": "https://elfeel.me/#mahmoud-elfeel",
+    name: "Mahmoud Elfeel",
+    url: "https://elfeel.me",
+  },
+};
+
 export default async function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" data-theme="dark">
       <body className="crt-root" data-theme="dark">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(anubisStructuredData).replace(/</g, "\\u003c"),
+          }}
+        />
         <HorrorFX />
         <div className="crt-overlay" aria-hidden="true">
           <div className="crt-overlay__scanlines" />
