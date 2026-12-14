@@ -1,5 +1,7 @@
 export const runtime = 'nodejs';
 
+import type { Metadata } from 'next';
+import { cache } from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getDb } from '@/lib/db';
@@ -9,7 +11,7 @@ import { updatePfp as doUpdatePfp, changePassword as doChangePassword, logout } 
 import { avatarUrl } from '@/lib/storage';
 import Avatar from '@/components/Avatar';
 
-async function getProfile(username: string) {
+const getProfile = cache(async (username: string) => {
   const db = await getDb();
   const u = await db.collection('users').findOne<{ _id: string; username: string; pfp?: string }>(
     { username: username.toLowerCase() },
@@ -32,6 +34,25 @@ async function getProfile(username: string) {
   );
 
   return { id: u._id, username: u.username, pfp: u.pfp ?? '', levels };
+});
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ username: string }>;
+}): Promise<Metadata> {
+  const profile = await getProfile((await params).username);
+  if (!profile) notFound();
+  const title = '@' + profile.username + ' | Anubis ARG';
+  const description = 'View public puzzle clears and progress for @' + profile.username + ' in Anubis ARG.';
+  const canonical = '/u/' + encodeURIComponent(profile.username);
+  return {
+    title,
+    description,
+    alternates: { canonical },
+    openGraph: { type: 'profile', url: canonical, title, description },
+    twitter: { card: 'summary', title, description },
+  };
 }
 
 export default async function Page({
