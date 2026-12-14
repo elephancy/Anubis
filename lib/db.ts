@@ -23,7 +23,11 @@ async function getClient(): Promise<MongoClientType> {
       });
       await client.connect();
       return client;
-    })();
+    })().catch((error) => {
+      // Share in-flight connects, but let the next request retry after an outage.
+      delete g._mongoClientPromise;
+      throw error;
+    });
     g._mongoIndexesEnsured = false;
   }
 
